@@ -15,3 +15,6 @@ Rules:
 
 Bonus Task: flag a directory where many files jump from low
 to high entropy within a short time window.
+
+NAME:Zyad Aly Youssef
+
